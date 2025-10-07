@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Oreo Cheesecake - Product Page</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+        body {
+            background: #f7f7f7;
+            color: #333;
+            font-family: Arial, sans-serif;
+        }
+        .main-container {
+            max-width: 700px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            padding: 2.5rem 2rem;
+        }
+        .back-btn {
+            position: absolute;
+            left: 30px;
+            top: 30px;
+            z-index: 10;
+            width: 44px;
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: #8f5230;
+            color: #fff;
+            border: none;
+            font-size: 1.5em;
+            transition: background-color 0.3s;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+            text-decoration: none;
+        }
+        .back-btn:hover {
+            background-color: rgb(117, 63, 26);
+            color: #fff;
+        }
+        .product-img {
+            width: 100%;
+            max-width: 350px;
+            border-radius: 10px;
+            margin: 0 auto 1.5rem auto;
+            display: block;
+        }
+        .product-title {
+            color: rgb(139, 75, 33);
+            font-size: 2.2em;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        .product-price {
+            color: #8f5230;
+            font-size: 1.7em;
+            margin-bottom: 1rem;
+        }
+        .product-desc {
+            font-size: 1.1em;
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+        .btn.cta-btn {
+            padding: 12px 28px;
+            background-color: #8f5230;
+            color: #fff;
+            font-size: 1.1em;
+            border-radius: 5px;
+            border: none;
+            transition: background-color 0.3s;
+            margin-right: 10px;
+        }
+        .btn.cta-btn:hover {
+            background-color: rgb(117, 63, 26);
+            color: #fff;
+        }
+        .btn.buy-btn {
+            background-color: rgb(165, 118, 89);
+            color: #fff;
+        }
+        .btn.buy-btn:hover {
+            background-color: rgb(139, 75, 33);
+            color: #fff;
+        }
+        .reviews {
+            margin-top: 3rem;
+        }
+        .reviews h2 {
+            color: rgb(139, 75, 33);
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .review-rating {
+            color: #f1c40f;
+            font-size: 1.1em;
+        }
+        .review-sample {
+            background: #f7f7f7;
+            border-radius: 10px;
+            padding: 1rem 1.2rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid #e0e0e0;
+        }
+        .review-sample .fw-bold {
+            color: #8f5230;
+        }
+        .review-form h4 {
+            color: rgb(139, 75, 33);
+        }
+        .review-form .btn {
+            background-color: #8f5230;
+            color: #fff;
+        }
+        .review-form .btn:hover {
+            background-color: rgb(117, 63, 26);
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <div style="position: relative; min-height: 0;">
+        <a href="menu.html" class="back-btn" aria-label="Back">
+            &larr;
+        </a>
+    </div>
+    <div class="main-container">
+        <!-- Product Image -->
+        <div class="text-center mb-4">
+            <img src="Assets/Oreo Cheesecake.jpeg" alt="Oreo Cheesecake" class="product-img img-fluid" />
+        </div>
+        <!-- Product Details -->
+        <div class="text-center mb-5">
+            <div class="product-title">Oreo Cheesecake</div>
+            <div class="product-price">₹329 per slice | ₹1350 whole</div>
+            <div class="product-desc">Loaded with crunchy Oreos in every creamy bite. The ultimate mashup of cookie and cheesecake heaven.</div>
+            <div class="mt-4">
+                <a href="#" class="btn cta-btn">Add to Cart</a>
+                <a href="#" class="btn cta-btn buy-btn">Buy Now</a>
+            </div>
+        </div>
+        <hr class="my-5" />
+        <!-- Reviews Section -->
+        <div class="reviews">
+            <h2>Product Reviews</h2>
+            <!-- Sample Review -->
+            <div class="review-sample mb-4">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="fw-bold">Priya Sharma</span>
+                    <span class="review-rating">★★★★★</span>
+                </div>
+                <div>Absolutely delicious! The Oreo Cheesecake is amazing.</div>
+            </div>
+            <!-- Review Form -->
+            <form class="review-form">
+                <h4 class="mb-3">Leave a Review</h4>
+                <div class="mb-3">
+                    <label for="reviewer-name" class="form-label">Your Name</label>
+                    <input type="text" class="form-control" id="reviewer-name" placeholder="Enter your name" required />
+                </div>
+                <div class="mb-3">
+                    <label for="review-rating" class="form-label">Rating</label>
+                    <select class="form-select" id="review-rating" required>
+                        <option value="">Select rating</option>
+                        <option value="5">★★★★★</option>
+                        <option value="4">★★★★☆</option>
+                        <option value="3">★★★☆☆</option>
+                        <option value="2">★★☆☆☆</option>
+                        <option value="1">★☆☆☆☆</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label for="review-comment" class="form-label">Your Review</label>
+                    <textarea class="form-control" id="review-comment" rows="3" placeholder="Write your review here..." required></textarea>
+                </div>
+                <button type="submit" class="btn">Submit Review</button>
+            </form>
+        </div>
+    </div>
+    <!-- Bootstrap JS (optional, for some components) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
